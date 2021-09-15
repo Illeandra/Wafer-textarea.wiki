@@ -1,20 +1,20 @@
-# Wafer-text.js
-Wafer-text.js is a rich textarea which is completely free and easy to use !
+# WaferText.js
+WaferText.js is a rich textarea which is completely free and easy to use !
 This is the first version there may be some errors
 
 **How to apply**
 
-include wafer-text.js and waferStyle.css in header.
+include waferText.js and waferStyle.css in header.
 
     <link rel="stylesheet" href="waferStyle.css">
-    <script src="wafer-text.js"></script>
+    <script src="waferText.js"></script>
 
 wafer.js declaration to div.
 
      <div id="content"></div>
       
      <script>
-        new Wafertext('#content');
+        new WaferText('#content');
      </script>
 
 Sample Results : 👍
@@ -23,7 +23,7 @@ Sample Results : 👍
 
 With custom toolbar :
 
-new Wafertext('#content').newToolBar(['link', 'bold', 'headingSelection']);
+new WaferText('#content').newToolBar(['link', 'bold', 'headingSelection']);
 
 Result :
 
@@ -61,7 +61,7 @@ To get content text with form.
 
 Script :
 
-    new Wafertext('#content').newToolBar(['headingSelection', 'link', 'bold']).getText();
+    new WaferText('#content').newToolBar(['headingSelection', 'link', 'bold']).getText();
 
   data.php :
 
